@@ -1,0 +1,314 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #ece9ff;
+}
+
+.dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 230px;
+  background-color: rgb(95, 8, 88); /* darker tone for side background */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.portal-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 6px 0;
+  transition: 0.3s;
+}
+
+.sidebar li:hover,
+.sidebar li.active {
+  background-color: rgb(175, 17, 160);
+}
+
+.logout {
+  background-color: rgb(175, 17, 160);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  background-color: #f2f0ff;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  border-radius: 10px;
+  padding: 15px 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+/* Filters */
+.filters {
+  margin: 15px 0;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* Attendance */
+.attendance-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.stat {
+  background-color: rgba(175, 17, 160, 0.2);
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 600;
+  color: rgb(90, 0, 82);
+}
+
+.student-lists {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.student-lists div {
+  width: 45%;
+}
+
+.student-lists ul {
+  list-style: none;
+  padding: 0;
+}
+
+.student-lists li {
+  background: rgba(175, 17, 160, 0.1);
+  margin: 4px 0;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background-color: rgb(175, 17, 160);
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Buttons */
+.button-group {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.upload,
+.edit,
+.download {
+  background-color: rgb(175, 17, 160);
+  border: none;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.download:hover,
+.upload:hover,
+.edit:hover {
+  background-color: rgb(145, 10, 132);
+}
+
+/* Notices */
+.notice-list {
+  list-style: none;
+  padding: 0;
+}
+
+.notice-list li {
+  background: rgba(175, 17, 160, 0.08);
+  border-left: 5px solid rgb(175, 17, 160);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+/* =============================== */
+/* 🟣 EXAM PAPERS SECTION STYLING  */
+/* =============================== */
+
+.exam-paper-section {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+.exam-paper-section h3 {
+  color: rgb(175, 17, 160);
+  font-size: 22px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.class-dropdown {
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-left: 10px;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Table Styling */
+.exam-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.fee-table-body{
+    text-align: center;
+}
+
+.exam-table th {
+  background-color: rgb(175, 17, 160);
+  color: white;
+  font-weight: 600;
+  padding: 12px;
+  text-align: left;
+}
+
+.exam-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.exam-table tr:hover {
+  background-color: #f8f2ff;
+}
+
+/* Upload Button */
+.upload-btn {
+  background-color: rgb(175, 17, 160);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.upload-btn:hover {
+  background-color: rgb(140, 0, 130);
+  transform: scale(1.05);
+}
+
+/* Smooth transitions for hover effects */
+.exam-paper-section,
+.exam-table,
+.upload-btn {
+  transition: all 0.2s ease-in-out;
+}
+
+/* ===========================
+   Added sections styles ONLY
+   (CourseSchedule, ClassSchedule,
+    ParentFeedback, StudentFeedback)
+   Append this to AdminDashboard.css
+   =========================== */
+
+.small-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.small-table th {
+  background-color: rgb(175, 17, 160);
+  color: #fff;
+  padding: 10px;
+  text-align: left;
+}
+
+.small-table td {
+  padding: 10px;
+  border-bottom: 1px solid #e6e0f6;
+}
+
+.error-note {
+  color: #b00020;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+/* notice-list already exists, but ensure spacing for feedback lists */
+.notice-list li p {
+  margin: 6px 0 0 0;
+  color: #2b214d;
+}
+
+/* tiny responsive tweak so small tables scroll on very small screens */
+@media (max-width: 640px) {
+  .small-table,
+  .exam-table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+}
+

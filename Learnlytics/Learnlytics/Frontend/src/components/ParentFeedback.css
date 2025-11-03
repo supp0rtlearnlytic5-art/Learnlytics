@@ -1,0 +1,96 @@
+.feedback-container {
+  background: #f4f7fb;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.feedback-title {
+  color: #2a3d66;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.feedback-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  width: 90%;
+  max-width: 600px;
+}
+
+.feedback-section {
+  margin-bottom: 25px;
+}
+
+.feedback-section label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.stars {
+  display: flex;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.star:hover {
+  transform: scale(1.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+textarea {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-size: 1rem;
+  outline: none;
+  resize: none;
+}
+
+textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.4);
+}
+
+.submit-btn {
+  width: 100%;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #2563eb;
+}
+
+.thank-you {
+  background: #e0f7fa;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.thank-you h3 {
+  color: #2a3d66;
+  margin-bottom: 10px;
+}
+
+.thank-you p {
+  color: #555;
+}
